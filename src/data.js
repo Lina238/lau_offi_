@@ -7,10 +7,10 @@ export const profile = {
 }
 
 export const socials = [
-  { name: 'Twitch', handle: 'Lives gaming', url: 'https://www.twitch.tv/', color: '#9146ff' }, // ⚠️ mets ici le lien de ta chaîne Twitch
+  { name: 'Twitch', handle: 'Lives gaming', url: 'https://www.twitch.tv/lau_offi', color: '#9146ff' },
   { name: 'TikTok', handle: '@lau_off0', url: 'https://www.tiktok.com/@lau_off0', color: '#ff2a55' },
   { name: 'Instagram', handle: '@lau_offi_', url: 'https://www.instagram.com/lau_offi_/', color: '#e1306c' },
-  { name: 'YouTube', handle: 'Vidéos longues', url: 'https://www.youtube.com/', color: '#ff2a2a' }, // ⚠️ mets ici le lien de ta chaîne YouTube
+  { name: 'YouTube', handle: 'Vidéos longues', url: 'https://www.youtube.com/@Lau_offii', color: '#ff2a2a' },
 ]
 
 export const stats = [
